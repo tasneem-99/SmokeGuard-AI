@@ -44,7 +44,7 @@ Screenshot Locust (RPS / latency) and the Container App replica count in the por
 
 ## Team split (from your plan)
 Frontend -> `frontend/` | AI -> `training/` | Backend -> `backend/` | Cloud -> `infra/` + `.github/` | Integration -> tests + loadtest
-## Cloud Deployment – Member 5
+## Cloud Deployment 
 
 ### Deployment Platform
 The SmokeGuard AI application was deployed using **Streamlit Community Cloud**.
@@ -78,7 +78,7 @@ Screenshots of the application and detection results are available in:
 
 `documentation/deployment screenshots/`
 
-### 5 Responsibilities
+### Responsibilities
 - Prepared cloud deployment configuration.
 - Configured the Streamlit deployment.
 - Verified the public application URL.
